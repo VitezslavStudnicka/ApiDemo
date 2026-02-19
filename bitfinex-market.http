@@ -1,0 +1,18 @@
+### Bitfinex BTC market API checks (IntelliJ HTTP Client)
+@host = http://localhost:8080
+
+### Current BTC tick (live from Bitfinex websocket cache)
+GET {{host}}/api/market/btc/current
+Accept: application/json
+
+### BTC candles - 1 minute
+GET {{host}}/api/market/btc/candles?interval=1m&limit=50
+Accept: application/json
+
+### BTC candles - 5 minute
+GET {{host}}/api/market/btc/candles?interval=5m&limit=50
+Accept: application/json
+
+### BTC candles - 15 minute
+GET {{host}}/api/market/btc/candles?interval=15m&limit=50
+Accept: application/json
